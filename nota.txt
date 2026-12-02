@@ -1,2 +1,4 @@
 linha um
 linha dois - Branch funcionalidade1
+linha tres - Branch funcionalidade2
+
